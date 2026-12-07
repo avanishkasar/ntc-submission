@@ -1,11 +1,18 @@
+"""Trapping Rain Water — O(1) space two-pointer boundary tracking."""
+
+
 def trap(height: list[int]) -> int:
-    if not height:
+    """Calculate total trapped rainwater volume across elevation bars.
+
+    Time: O(n), Space: O(1)
+    """
+    if len(height) < 3:
         return 0
     lo, hi = 0, len(height) - 1
     left_max, right_max = height[lo], height[hi]
     water = 0
     while lo < hi:
-        if left_max < right_max:
+        if left_max <= right_max:
             lo += 1
             left_max = max(left_max, height[lo])
             water += left_max - height[lo]
