@@ -1,7 +1,14 @@
+"""Rotting Oranges — multi-source BFS level propagation."""
 from collections import deque
 
 
 def oranges_rotting(grid: list[list[int]]) -> int:
+    """Compute minutes until no fresh orange remains, or -1 if impossible.
+
+    Time: O(m * n), Space: O(m * n)
+    """
+    if not grid or not grid[0]:
+        return 0
     rows, cols = len(grid), len(grid[0])
     g = [r[:] for r in grid]
     q: deque[tuple[int, int]] = deque()
@@ -12,6 +19,8 @@ def oranges_rotting(grid: list[list[int]]) -> int:
                 q.append((r, c))
             elif g[r][c] == 1:
                 fresh += 1
+    if fresh == 0:
+        return 0
     minutes = 0
     while q and fresh > 0:
         for _ in range(len(q)):
