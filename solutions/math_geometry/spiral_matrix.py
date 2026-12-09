@@ -1,4 +1,11 @@
+"""Spiral Matrix — shrinking four-boundary traversal."""
+
+
 def spiral_order(matrix: list[list[int]]) -> list[int]:
+    """Return matrix elements in clockwise spiral order.
+
+    Time: O(m * n), Space: O(1) auxiliary
+    """
     if not matrix or not matrix[0]:
         return []
     res: list[int] = []
