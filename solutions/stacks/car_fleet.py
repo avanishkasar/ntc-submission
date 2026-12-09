@@ -1,8 +1,16 @@
+"""Car Fleet — reverse-sorted arrival time monotonic stack."""
+
+
 def car_fleet(target: int, position: list[int], speed: list[int]) -> int:
-    pairs = sorted(zip(position, speed), reverse=True)
-    stack: list[float] = []
-    for p, s in pairs:
-        time = (target - p) / s
-        if not stack or time > stack[-1]:
-            stack.append(time)
-    return len(stack)
+    """Count distinct car fleets arriving at destination target.
+
+    Time: O(n log n), Space: O(n)
+    """
+    fleets = 0
+    slowest_eta = 0.0
+    for pos, spd in sorted(zip(position, speed), reverse=True):
+        eta = (target - pos) / spd
+        if eta > slowest_eta:
+            fleets += 1
+            slowest_eta = eta
+    return fleets
