@@ -1,6 +1,13 @@
+"""Palindromic Substrings — expand-around-center counting."""
+
+
 def count_substrings(s: str) -> int:
-    total = 0
+    """Count all palindromic substrings inside s.
+
+    Time: O(n^2), Space: O(1)
+    """
     n = len(s)
+    total = 0
 
     def expand(l: int, r: int) -> int:
         cnt = 0
@@ -11,5 +18,6 @@ def count_substrings(s: str) -> int:
         return cnt
 
     for i in range(n):
-        total += expand(i, i) + expand(i, i + 1)
+        total += expand(i, i)
+        total += expand(i, i + 1)
     return total
