@@ -1,20 +1,35 @@
-def count_components(n: int, edges: list[list[int]]) -> int:
-    parent = list(range(n))
-    rank = [1] * n
+"""Connected Components — Disjoint Set Union with path halving & size rank."""
 
-    def find(x: int) -> int:
-        while parent[x] != x:
-            parent[x] = parent[parent[x]]
-            x = parent[x]
+
+class UnionFind:
+    """Disjoint set supporting O(alpha(n)) find and union."""
+
+    def __init__(self, n: int) -> None:
+        self.parent = list(range(n))
+        self.size = [1] * n
+        self.count = n
+
+    def find(self, x: int) -> int:
+        while self.parent[x] != x:
+            self.parent[x] = self.parent[self.parent[x]]
+            x = self.parent[x]
         return x
 
-    components = n
+    def union(self, a: int, b: int) -> bool:
+        ra, rb = self.find(a), self.find(b)
+        if ra == rb:
+            return False
+        if self.size[ra] < self.size[rb]:
+            ra, rb = rb, ra
+        self.parent[rb] = ra
+        self.size[ra] += self.size[rb]
+        self.count -= 1
+        return True
+
+
+def count_components(n: int, edges: list[list[int]]) -> int:
+    """Count connected components in an undirected graph of n vertices."""
+    uf = UnionFind(n)
     for u, v in edges:
-        ru, rv = find(u), find(v)
-        if ru != rv:
-            if rank[ru] < rank[rv]:
-                ru, rv = rv, ru
-            parent[rv] = ru
-            rank[ru] += rank[rv]
-            components -= 1
-    return components
+        uf.union(u, v)
+    return uf.count
