@@ -1,3 +1,4 @@
+"""Invert Binary Tree — recursive mirror swap."""
 from collections import deque
 
 
@@ -9,6 +10,10 @@ class TreeNode:
 
 
 def invert_tree(root: TreeNode | None) -> TreeNode | None:
+    """Mirror binary tree left and right subtrees recursively.
+
+    Time: O(n), Space: O(h)
+    """
     if not root:
         return None
     root.left, root.right = invert_tree(root.right), invert_tree(root.left)
@@ -16,6 +21,7 @@ def invert_tree(root: TreeNode | None) -> TreeNode | None:
 
 
 def invert_from_list(vals: list[int | None]) -> list[int | None]:
+    """Serialize level-order array, invert tree, and deserialize level-order."""
     if not vals:
         return []
     nodes = [TreeNode(v) if v is not None else None for v in vals]
