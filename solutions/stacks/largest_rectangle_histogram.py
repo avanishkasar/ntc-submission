@@ -1,14 +1,17 @@
+"""Largest Rectangle in Histogram — monotonic increasing stack with sentinel."""
+
+
 def largest_rectangle_area(heights: list[int]) -> int:
-    stack: list[tuple[int, int]] = []
+    """Compute area of largest rectangle fitting inside histogram bars.
+
+    Time: O(n), Space: O(n)
+    """
+    stack: list[int] = []
     best = 0
-    for i, h in enumerate(heights):
-        start = i
-        while stack and stack[-1][1] > h:
-            idx, height = stack.pop()
-            best = max(best, height * (i - idx))
-            start = idx
-        stack.append((start, h))
-    n = len(heights)
-    for idx, height in stack:
-        best = max(best, height * (n - idx))
+    for i, h in enumerate(heights + [0]):
+        while stack and heights[stack[-1]] > h:
+            height = heights[stack.pop()]
+            width = i if not stack else i - stack[-1] - 1
+            best = max(best, height * width)
+        stack.append(i)
     return best
