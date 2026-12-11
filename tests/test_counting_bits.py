@@ -17,5 +17,8 @@ class TestCountingBits(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(count_bits(5,), [0, 1, 1, 2, 1, 2])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(count_bits(0,), [0])
+
 if __name__ == "__main__":
     unittest.main()
