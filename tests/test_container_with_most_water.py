@@ -17,5 +17,8 @@ class TestContainerWithMostWater(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(max_area([1, 1],), 1)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(max_area([4, 3, 2, 1, 4],), 16)
+
 if __name__ == "__main__":
     unittest.main()
