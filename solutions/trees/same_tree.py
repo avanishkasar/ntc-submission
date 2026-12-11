@@ -1,3 +1,6 @@
+"""Same Tree — structural and value equality DFS."""
+
+
 class TreeNode:
     def __init__(self, val: int = 0, left: "TreeNode | None" = None, right: "TreeNode | None" = None):
         self.val = val
@@ -6,15 +9,20 @@ class TreeNode:
 
 
 def is_same_tree(p: TreeNode | None, q: TreeNode | None) -> bool:
-    if not p and not q:
+    """Return True if two binary trees have identical structure and node values.
+
+    Time: O(n), Space: O(h)
+    """
+    if p is None and q is None:
         return True
-    if not p or not q or p.val != q.val:
+    if p is None or q is None or p.val != q.val:
         return False
     return is_same_tree(p.left, q.left) and is_same_tree(p.right, q.right)
 
 
 def is_same_tree_list(a: list[int | None], b: list[int | None]) -> bool:
-    def build(vals):
+    """Build two level-order trees and check equality."""
+    def build(vals: list[int | None]) -> TreeNode | None:
         if not vals:
             return None
         nodes = [TreeNode(v) if v is not None else None for v in vals]
@@ -25,4 +33,5 @@ def is_same_tree_list(a: list[int | None], b: list[int | None]) -> bool:
                 if 2 * i + 2 < len(nodes):
                     n.right = nodes[2 * i + 2]
         return nodes[0]
+
     return is_same_tree(build(a), build(b))
