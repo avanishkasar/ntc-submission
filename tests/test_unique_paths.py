@@ -17,5 +17,8 @@ class TestUniquePaths(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(unique_paths(3, 2), 3)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(unique_paths(1, 1), 1)
+
 if __name__ == "__main__":
     unittest.main()
