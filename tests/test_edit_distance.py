@@ -17,5 +17,8 @@ class TestEditDistance(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(min_distance('intention', 'execution'), 5)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(min_distance('', 'abc'), 3)
+
 if __name__ == "__main__":
     unittest.main()
