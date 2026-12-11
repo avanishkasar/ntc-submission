@@ -17,5 +17,8 @@ class TestEncodeDecodeStrings(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(roundtrip(['we', 'say', ':', 'yes', '!@#$%'],), ['we', 'say', ':', 'yes', '!@#$%'])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(roundtrip(['', 'a', ''],), ['', 'a', ''])
+
 if __name__ == "__main__":
     unittest.main()
