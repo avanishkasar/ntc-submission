@@ -17,5 +17,8 @@ class TestDailyTemperatures(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(daily_temperatures([30, 40, 50, 60],), [1, 1, 1, 0])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(daily_temperatures([30, 60, 90],), [1, 1, 0])
+
 if __name__ == "__main__":
     unittest.main()
