@@ -17,5 +17,8 @@ class TestLargestRectangleHistogram(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(largest_rectangle_area([2, 4],), 4)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(largest_rectangle_area([1],), 1)
+
 if __name__ == "__main__":
     unittest.main()
