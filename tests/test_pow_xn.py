@@ -17,5 +17,8 @@ class TestPowXn(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(my_pow(2.1, 3), 9.261)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(my_pow(2.0, -2), 0.25)
+
 if __name__ == "__main__":
     unittest.main()
