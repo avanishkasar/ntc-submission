@@ -17,5 +17,8 @@ class TestSingleNumber(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(single_number([4, 1, 2, 1, 2],), 4)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(single_number([1],), 1)
+
 if __name__ == "__main__":
     unittest.main()
