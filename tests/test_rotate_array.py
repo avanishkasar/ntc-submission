@@ -17,5 +17,8 @@ class TestRotateArray(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(rotate_array([-1, -100, 3, 99], 2), [3, 99, -1, -100])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(rotate_array([1], 5), [1])
+
 if __name__ == "__main__":
     unittest.main()
