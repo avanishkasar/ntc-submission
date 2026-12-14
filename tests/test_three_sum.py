@@ -17,5 +17,8 @@ class TestThreeSum(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(three_sum([0, 1, 1],), [])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(three_sum([0, 0, 0],), [[0, 0, 0]])
+
 if __name__ == "__main__":
     unittest.main()
