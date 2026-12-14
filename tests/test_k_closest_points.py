@@ -17,5 +17,8 @@ class TestKClosestPoints(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(k_closest_sorted([[3, 3], [5, -1], [-2, 4]], 2), [[-2, 4], [3, 3]])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(k_closest_sorted([[0, 0]], 1), [[0, 0]])
+
 if __name__ == "__main__":
     unittest.main()
