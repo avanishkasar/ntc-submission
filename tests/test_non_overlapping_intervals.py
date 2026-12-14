@@ -17,5 +17,8 @@ class TestNonOverlappingIntervals(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(erase_overlap_intervals([[1, 2], [1, 2], [1, 2]],), 2)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(erase_overlap_intervals([[1, 2], [2, 3]],), 0)
+
 if __name__ == "__main__":
     unittest.main()
