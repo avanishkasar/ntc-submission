@@ -17,5 +17,8 @@ class TestHappyNumber(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(is_happy(2,), False)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(is_happy(1,), True)
+
 if __name__ == "__main__":
     unittest.main()
