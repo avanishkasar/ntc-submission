@@ -17,5 +17,8 @@ class TestPermutationInString(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(check_inclusion('ab', 'eidboaoo'), False)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(check_inclusion('adc', 'dcda'), True)
+
 if __name__ == "__main__":
     unittest.main()
