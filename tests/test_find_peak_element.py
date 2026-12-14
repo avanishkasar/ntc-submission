@@ -17,5 +17,8 @@ class TestFindPeakElement(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(find_peak_element([1, 2, 1, 3, 5, 6, 4],) in (1, 5), True)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(find_peak_element([10],), 0)
+
 if __name__ == "__main__":
     unittest.main()
