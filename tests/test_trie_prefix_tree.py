@@ -17,5 +17,8 @@ class TestTriePrefixTree(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(run_trie_ops([('search', 'empty')],), [False])
 
+    def test_case_3(self) -> None:
+        self.assertEqual(run_trie_ops([('insert', ''), ('search', ''), ('starts_with', '')],), [None, True, True])
+
 if __name__ == "__main__":
     unittest.main()
