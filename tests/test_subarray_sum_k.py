@@ -17,5 +17,8 @@ class TestSubarraySumK(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(subarray_sum([1, 2, 3], 3), 2)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(subarray_sum([1, -1, 0], 0), 3)
+
 if __name__ == "__main__":
     unittest.main()
