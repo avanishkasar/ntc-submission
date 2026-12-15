@@ -17,5 +17,8 @@ class TestUnionFindComponents(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(count_components(5, [[0, 1], [1, 2], [2, 3], [3, 4]]), 1)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(count_components(4, []), 4)
+
 if __name__ == "__main__":
     unittest.main()
