@@ -20,5 +20,8 @@ class TestTrappingRainWater(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(trap([],), 0)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(trap([1, 2],), 0)
+
 if __name__ == "__main__":
     unittest.main()
