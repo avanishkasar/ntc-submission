@@ -20,5 +20,8 @@ class TestKokoEatingBananas(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(min_eating_speed([30, 11, 23, 4, 20], 6), 23)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(min_eating_speed([1], 1), 1)
+
 if __name__ == "__main__":
     unittest.main()
