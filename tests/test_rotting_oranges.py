@@ -17,5 +17,8 @@ class TestRottingOranges(unittest.TestCase):
     def test_case_2(self) -> None:
         self.assertEqual(oranges_rotting([[2, 1, 1], [0, 1, 1], [1, 0, 1]],), -1)
 
+    def test_case_3(self) -> None:
+        self.assertEqual(oranges_rotting([[0, 2]],), 0)
+
 if __name__ == "__main__":
     unittest.main()
