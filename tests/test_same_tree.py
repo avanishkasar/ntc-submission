@@ -20,5 +20,8 @@ class TestSameTree(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(is_same_tree_list([1, 2, 1], [1, 1, 2]), False)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(is_same_tree_list([], []), True)
+
 if __name__ == "__main__":
     unittest.main()
