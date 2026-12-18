@@ -20,5 +20,8 @@ class TestPartitionEqualSubset(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(can_partition([1, 1],), True)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(can_partition([2, 2, 1, 1],), True)
+
 if __name__ == "__main__":
     unittest.main()
