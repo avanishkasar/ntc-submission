@@ -20,5 +20,8 @@ class TestCarFleet(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(car_fleet(100, [0, 2, 4], [4, 2, 1]), 1)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(car_fleet(10, [0, 4, 2], [2, 1, 3]), 1)
+
 if __name__ == "__main__":
     unittest.main()
