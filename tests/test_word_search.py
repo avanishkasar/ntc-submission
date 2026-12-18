@@ -20,5 +20,8 @@ class TestWordSearch(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(exist([['A','B','C','E'],['S','F','C','S'],['A','D','E','E']], 'ABCB'), False)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(exist([['a']], 'a'), True)
+
 if __name__ == "__main__":
     unittest.main()
