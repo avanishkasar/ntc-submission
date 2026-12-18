@@ -20,5 +20,8 @@ class TestLongestIncreasingSubseq(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(length_of_lis([7, 7, 7, 7, 7],), 1)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(length_of_lis([],), 0)
+
 if __name__ == "__main__":
     unittest.main()
