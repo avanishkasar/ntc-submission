@@ -20,5 +20,8 @@ class TestCombinationSum(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(combination_sum([2], 1), [])
 
+    def test_case_4(self) -> None:
+        self.assertEqual(combination_sum([1], 1), [[1]])
+
 if __name__ == "__main__":
     unittest.main()
