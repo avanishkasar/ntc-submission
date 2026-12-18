@@ -20,5 +20,8 @@ class TestDijkstraShortestPath(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(network_delay_time([[1, 2, 1]], 2, 2), -1)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(network_delay_time([], 1, 1), 0)
+
 if __name__ == "__main__":
     unittest.main()
