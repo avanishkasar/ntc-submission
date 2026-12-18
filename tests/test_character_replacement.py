@@ -20,5 +20,8 @@ class TestCharacterReplacement(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(character_replacement('AAAA', 0), 4)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(character_replacement('ABCD', 0), 1)
+
 if __name__ == "__main__":
     unittest.main()
