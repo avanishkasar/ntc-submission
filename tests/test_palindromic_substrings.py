@@ -20,5 +20,8 @@ class TestPalindromicSubstrings(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(count_substrings('a',), 1)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(count_substrings('',), 0)
+
 if __name__ == "__main__":
     unittest.main()
