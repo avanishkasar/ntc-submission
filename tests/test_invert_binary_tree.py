@@ -20,5 +20,8 @@ class TestInvertBinaryTree(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(invert_from_list([],), [])
 
+    def test_case_4(self) -> None:
+        self.assertEqual(invert_from_list([1],), [1])
+
 if __name__ == "__main__":
     unittest.main()
