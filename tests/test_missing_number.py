@@ -20,5 +20,8 @@ class TestMissingNumber(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(missing_number([9, 6, 4, 2, 3, 5, 7, 0, 1],), 8)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(missing_number([0],), 1)
+
 if __name__ == "__main__":
     unittest.main()
