@@ -20,5 +20,8 @@ class TestPermutations(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(permute_sorted([1],), [[1]])
 
+    def test_case_4(self) -> None:
+        self.assertEqual(permute_sorted([],), [[]])
+
 if __name__ == "__main__":
     unittest.main()
