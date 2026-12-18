@@ -20,5 +20,8 @@ class TestMergeTwoSortedLists(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(merge_lists_from_py([], [0]), [0])
 
+    def test_case_4(self) -> None:
+        self.assertEqual(merge_lists_from_py([5], []), [5])
+
 if __name__ == "__main__":
     unittest.main()
