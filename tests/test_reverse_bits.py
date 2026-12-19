@@ -20,5 +20,8 @@ class TestReverseBits(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(reverse_bits(0,), 0)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(reverse_bits(1,), 2147483648)
+
 if __name__ == "__main__":
     unittest.main()
