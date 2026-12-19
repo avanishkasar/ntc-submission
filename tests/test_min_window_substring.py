@@ -20,5 +20,8 @@ class TestMinWindowSubstring(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(min_window('a', 'aa'), '')
 
+    def test_case_4(self) -> None:
+        self.assertEqual(min_window('aa', 'aa'), 'aa')
+
 if __name__ == "__main__":
     unittest.main()
