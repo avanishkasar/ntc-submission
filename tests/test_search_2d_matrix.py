@@ -20,5 +20,8 @@ class TestSearch2dMatrix(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(search_matrix([[1]], 1), True)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(search_matrix([[1]], 0), False)
+
 if __name__ == "__main__":
     unittest.main()
