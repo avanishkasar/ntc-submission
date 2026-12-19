@@ -20,5 +20,8 @@ class TestValidateBst(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(is_valid_bst_list([],), True)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(is_valid_bst_list([1],), True)
+
 if __name__ == "__main__":
     unittest.main()
