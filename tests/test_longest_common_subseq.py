@@ -20,5 +20,8 @@ class TestLongestCommonSubseq(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(longest_common_subsequence('abc', 'def'), 0)
 
+    def test_case_4(self) -> None:
+        self.assertEqual(longest_common_subsequence('', 'abc'), 0)
+
 if __name__ == "__main__":
     unittest.main()
