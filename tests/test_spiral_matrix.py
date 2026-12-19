@@ -20,5 +20,8 @@ class TestSpiralMatrix(unittest.TestCase):
     def test_case_3(self) -> None:
         self.assertEqual(spiral_order([[1]],), [1])
 
+    def test_case_4(self) -> None:
+        self.assertEqual(spiral_order([],), [])
+
 if __name__ == "__main__":
     unittest.main()
