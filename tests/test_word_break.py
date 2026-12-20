@@ -23,5 +23,8 @@ class TestWordBreak(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(word_break('', ['a']), True)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(word_break('a', []), False)
+
 if __name__ == "__main__":
     unittest.main()
