@@ -23,5 +23,8 @@ class TestGasStation(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(can_complete_circuit([4], [4]), 0)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(can_complete_circuit([3], [4]), -1)
+
 if __name__ == "__main__":
     unittest.main()
