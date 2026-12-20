@@ -23,5 +23,8 @@ class TestMoveZeroes(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(move_zeroes([0, 0, 1],), [1, 0, 0])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(move_zeroes([],), [])
+
 if __name__ == "__main__":
     unittest.main()
