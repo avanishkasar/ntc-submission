@@ -23,5 +23,8 @@ class TestEditDistance(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(min_distance('abc', ''), 3)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(min_distance('same', 'same'), 0)
+
 if __name__ == "__main__":
     unittest.main()
