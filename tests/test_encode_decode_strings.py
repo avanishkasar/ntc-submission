@@ -23,5 +23,8 @@ class TestEncodeDecodeStrings(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(roundtrip([],), [])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(roundtrip(['3#abc', '#'],), ['3#abc', '#'])
+
 if __name__ == "__main__":
     unittest.main()
