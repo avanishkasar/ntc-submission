@@ -23,5 +23,8 @@ class TestContainsDuplicate(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(contains_duplicate([],), False)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(contains_duplicate([42],), False)
+
 if __name__ == "__main__":
     unittest.main()
