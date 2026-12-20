@@ -23,5 +23,8 @@ class TestTwoSumSorted(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(two_sum_sorted([-5, -2, 0, 3, 9], 1), [2, 4])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(two_sum_sorted([1, 2, 3, 4], 10), [])
+
 if __name__ == "__main__":
     unittest.main()
