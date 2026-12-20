@@ -23,5 +23,8 @@ class TestRotateImage(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(rotate_image([[1, 2], [3, 4]],), [[3, 1], [4, 2]])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(rotate_image([],), [])
+
 if __name__ == "__main__":
     unittest.main()
