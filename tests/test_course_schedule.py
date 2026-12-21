@@ -23,5 +23,8 @@ class TestCourseSchedule(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(can_finish(1, []), True)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(can_finish(3, [[0, 1], [1, 2], [2, 0]]), False)
+
 if __name__ == "__main__":
     unittest.main()
