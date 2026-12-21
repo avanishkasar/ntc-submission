@@ -23,5 +23,8 @@ class TestInsertInterval(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(insert_interval([[1, 5]], [2, 3]), [[1, 5]])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(insert_interval([[3, 5]], [1, 2]), [[1, 2], [3, 5]])
+
 if __name__ == "__main__":
     unittest.main()
