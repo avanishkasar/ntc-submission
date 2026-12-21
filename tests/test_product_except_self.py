@@ -23,5 +23,8 @@ class TestProductExceptSelf(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(product_except_self([0, 0, 5],), [0, 0, 0])
 
+    def test_case_5(self) -> None:
+        self.assertEqual(product_except_self([1, 1, 1, 1],), [1, 1, 1, 1])
+
 if __name__ == "__main__":
     unittest.main()
