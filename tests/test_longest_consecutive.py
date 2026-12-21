@@ -23,5 +23,8 @@ class TestLongestConsecutive(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(longest_consecutive([5],), 1)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(longest_consecutive([1, 2, 0, 1],), 3)
+
 if __name__ == "__main__":
     unittest.main()
