@@ -23,5 +23,8 @@ class TestEvalRpn(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(eval_rpn(['42'],), 42)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(eval_rpn(['6', '-3', '/'],), -2)
+
 if __name__ == "__main__":
     unittest.main()
