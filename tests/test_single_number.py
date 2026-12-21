@@ -23,5 +23,8 @@ class TestSingleNumber(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(single_number([-3, -3, 7],), 7)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(single_number([0, 99, 0],), 99)
+
 if __name__ == "__main__":
     unittest.main()
