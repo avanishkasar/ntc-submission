@@ -23,5 +23,8 @@ class TestBinarySearch(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(binary_search([5], -5), -1)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(binary_search([], 1), -1)
+
 if __name__ == "__main__":
     unittest.main()
