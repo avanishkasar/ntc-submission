@@ -23,5 +23,8 @@ class TestLastStoneWeight(unittest.TestCase):
     def test_case_4(self) -> None:
         self.assertEqual(last_stone_weight([],), 0)
 
+    def test_case_5(self) -> None:
+        self.assertEqual(last_stone_weight([10, 4, 2, 10],), 2)
+
 if __name__ == "__main__":
     unittest.main()
